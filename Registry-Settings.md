@@ -1,0 +1,15 @@
+WinSparkle’s behavior can be configured by tweaking its registry settings described in the table below. They are stored in the `Software\<VENDOR>\<APPNAME>\WinSparkle` registry key. Note that all values are of the `REG_SZ` type, no matter what their "logical" type is.
+
+Available settings are:
+
+| key             | C type | description                                 |
+|-----------------|--------|---------------------------------------------|
+| CheckForUpdates | bool   | whether WinSparkle should check for updates |
+| LastCheckTime   | time_t |                                             |
+
+Additionally, the following settings are used internally:
+
+| key             | C type | description                                 |
+|-----------------|--------|---------------------------------------------|
+| SkipThisVersion | string | if the user skipped an update, then the version to ignore is stored here (e.g. "1.4.3") |
+| DidRunOnce      | bool   | was the app launched at least once already? |
