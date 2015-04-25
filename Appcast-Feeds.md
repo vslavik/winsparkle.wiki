@@ -15,3 +15,15 @@ Sparkle feeds format allows specifying update's platform with the `sparkle:os` a
  * `windows` for any Windows downloads
  * `windows-x86` for 32-bit Windows
  * `windows-x64` for 64-bit Windows. Notice that this will only be used by 64-bit WinSparkle.dll, it does *not* check the OS bitness. In other words, 32-bit WinSparkle.dll will not use this item even if running on 64-bit Windows in WoW64 mode.
+
+### Installer Arguments
+
+On Windows, the enclosure is typically some kind of installer — a MSI, InnoSetup etc. It is often useful to pass additional arguments to the installer when launching it, e.g. to force non-interactive installation with reduce UI (notice that the installer shouldn’t be *completely* invisible, because neither WinSparkle nor the hosting application is showing any UI at the time). The sparkle:installerArguments` extension attribute can be used for this purpose.
+
+Useful values for common installers are listed below:
+
+| Installer | `<sparkle:installerArguments>` | Notes                                                    |
+|-----------|--------------------------------|----------------------------------------------------------|
+| InnoSetup | `/SILENT /SP-`                 | Shows only progress and errors, no startup prompt. [(docs)](http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline) |
+| MSI       | `/passive`                     | Unattended mode, shows progress bar only.                |
+| 
