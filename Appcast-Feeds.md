@@ -18,7 +18,7 @@ Sparkle feeds format allows specifying update's platform with the `sparkle:os` a
 
 ### Installer Arguments
 
-On Windows, the enclosure is typically some kind of installer — a MSI, InnoSetup etc. It is often useful to pass additional arguments to the installer when launching it, e.g. to force non-interactive installation with reduce UI (notice that the installer shouldn’t be *completely* invisible, because neither WinSparkle nor the hosting application is showing any UI at the time). The sparkle:installerArguments` extension attribute can be used for this purpose.
+On Windows, the enclosure is typically some kind of installer — a MSI, InnoSetup etc. It is often useful to pass additional arguments to the installer when launching it, e.g. to force non-interactive installation with reduce UI (notice that the installer shouldn’t be *completely* invisible, because neither WinSparkle nor the hosting application is showing any UI at the time). The `sparkle:installerArguments` extension attribute can be used for this purpose.
 
 Useful values for common installers are listed below:
 
