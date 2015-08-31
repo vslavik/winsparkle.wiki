@@ -1,4 +1,4 @@
-WinSparkle’s behavior can be configured by tweaking its registry settings described in the table below. They are stored in the `Software\<VENDOR>\<APPNAME>\WinSparkle` registry key. Note that all values are of the `REG_SZ` type, no matter what their "logical" type is.
+WinSparkle’s behavior can be configured by tweaking its registry settings described in the table below (although it's always better to use the [public API](https://github.com/vslavik/winsparkle/blob/master/include/winsparkle.h)!). They are stored in the `Software\<VENDOR>\<APPNAME>\WinSparkle` registry key. Note that all values are of the `REG_SZ` type, no matter what their "logical" type is.
 
 Available settings are:
 
