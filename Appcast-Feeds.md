@@ -1,5 +1,31 @@
 WinSparkle shares its updates checking mechanism with [OS X Sparkle](http://sparkle.andymatuschak.org/). It reads information about available versions from an [appcast](https://web.archive.org/web/20140527195401/http://connectedflow.com/appcasting) — a RSS 2.0 feed with some extensions.
 
+The following snippet shows a sample RSS 2.0 feed with an `item` element representing the appcast:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>WinSparkle Test Appcast</title>
+        <description>Most recent updates to WinSparkle Test</description>
+        <language>en</language>
+        <item>
+            <title>Version 1.5.5880</title>
+            <sparkle:releaseNotesLink>
+                https://your_domain/your_path/release_notes.html
+            </sparkle:releaseNotesLink>
+            <pubDate>Fri, 06 Feb 2016 22:49:00 +0100</pubDate>
+            <enclosure url="https://your_domain/your_path/setup.exe"
+                       sparkle:version="1.5.5880"
+                       length="0"
+                       type="application/octet-stream" />
+        </item>
+    </channel>
+</rss>
+```
+
+Note that, in this example, the `enclosure` element's `length` is 0. While WinSparkle works without the `length` attribute, the RSS Best Practice Profile recommends setting `length` to 0 in case a publisher can't determine the enclosure's size.
+
 See [Sparkle documentation](https://github.com/sparkle-project/Sparkle/wiki/Publishing-An-Update) for detailed information about the feed format.  Currently not all options are supported by WinSparkle such as DSA signatures. See below for additional supported extensions.
 
 ## Publishing the Appcast
