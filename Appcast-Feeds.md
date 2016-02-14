@@ -48,7 +48,7 @@ On Windows, the enclosure is typically some kind of installer — a MSI, InnoSet
 
 Useful values for common installers are listed below:
 
-| Installer | `<sparkle:installerArguments>` | Notes                                                    |
+| Installer | `sparkle:installerArguments`   | Notes                                                    |
 |-----------|--------------------------------|----------------------------------------------------------|
 | InnoSetup | `/SILENT /SP-`                 | Shows only progress and errors, no startup prompt. [(docs)](http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline) |
 | MSI       | `/passive`                     | Unattended mode, shows progress bar only.                |
