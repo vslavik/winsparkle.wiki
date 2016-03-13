@@ -35,7 +35,7 @@ Before calling `win_sparkle_init()`, you must set the appcast URL with `win_spar
 ```c
 // Initialize WinSparkle as soon as the app itself is initialized, right
 // before entering the event loop:
-win_sparkle_set_appcast_url("http://winsparkle.org/example/appcast.xml");
+win_sparkle_set_appcast_url("https://winsparkle.org/example/appcast.xml");
 win_sparkle_init();
 ```
 
@@ -93,7 +93,7 @@ namespace WindowsFormsApplication1 // YOUR NAMESPACE CAN GO HERE
  public Form1()
         {
             InitializeComponent();
-            WinSparkle.win_sparkle_set_appcast_url("http://<your domain>/<your path to your>/appdescriptor.rss");
+            WinSparkle.win_sparkle_set_appcast_url("https://<your domain>/<your path to your>/appdescriptor.rss");
             //WinSparkle.win_sparkle_set_app_details("Company","App", "Version"); // THIS CALL NOT IMPLEMENTED YET
             WinSparkle.win_sparkle_init();
             WinSparkle.win_sparkle_check_update_with_ui();
