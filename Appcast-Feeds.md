@@ -1,4 +1,4 @@
-WinSparkle shares its updates checking mechanism with [OS X Sparkle](http://sparkle.andymatuschak.org/). It reads information about available versions from an [appcast](https://web.archive.org/web/20140527195401/http://connectedflow.com/appcasting) — a RSS 2.0 feed with some extensions.
+WinSparkle shares its updates checking mechanism with [OS X Sparkle](https://sparkle-project.org/). It reads information about available versions from an [appcast](https://web.archive.org/web/20140527195401/http://connectedflow.com/appcasting) — a RSS 2.0 feed with some extensions.
 
 The following snippet shows a sample RSS 2.0 feed with an `item` element representing the appcast:
 
