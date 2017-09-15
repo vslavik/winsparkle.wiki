@@ -90,18 +90,29 @@ namespace WindowsFormsApplication1 // YOUR NAMESPACE CAN GO HERE
 
 ```csharp
  // ... this is an EXCERPT from Form1.cs, showing !WinSparkle functions being called from our main form
- public Form1()
-        {
-            InitializeComponent();
-            WinSparkle.win_sparkle_set_appcast_url("https://<your domain>/<your path to your>/appdescriptor.rss");
-            //WinSparkle.win_sparkle_set_app_details("Company","App", "Version"); // THIS CALL NOT IMPLEMENTED YET
-            WinSparkle.win_sparkle_init();
-            WinSparkle.win_sparkle_check_update_with_ui();
-           
-        }
- // ... more code would go here...
- // ... somewhere as  you leave your app
-            WinSparkle.win_sparkle_cleanup();
+    public Form1()
+    {
+        InitializeComponent();
+        WinSparkle.win_sparkle_set_appcast_url("https://<your domain>/<your path to your>/appdescriptor.rss");
+        //WinSparkle.win_sparkle_set_app_details("Company","App", "Version"); // THIS CALL NOT IMPLEMENTED YET
+        //start automatic update checks.
+        WinSparkle.win_sparkle_init();
+    }
+
+    // ... more code would go here like a click handler
+    private void Form1_button1_click(object sender, EventArgs e)
+    {
+        //invoke manual update check from button or menu click.
+        WinSparkle.win_sparkle_check_update_with_ui();
+    }
+
+    // ... somewhere as  you leave your app like the window closed handler
+    private void Form1_Closed(object sender, EventArgs e)
+    {
+        //stop automatic update checks. Release native resources.
+        WinSparkle.win_sparkle_cleanup();
+    }
+            
 ```
 
 ### Setting VERSIONINFO resources
