@@ -2,7 +2,7 @@ WinSparkle shares its updates checking mechanism with [OS X Sparkle](https://spa
 
 The following snippet shows a sample RSS 2.0 feed with an `item` element representing the appcast:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
     <channel>
@@ -16,6 +16,7 @@ The following snippet shows a sample RSS 2.0 feed with an `item` element represe
             </sparkle:releaseNotesLink>
             <pubDate>Fri, 06 Feb 2016 22:49:00 +0100</pubDate>
             <enclosure url="https://your_domain/your_path/setup.exe"
+                       sparkle:dsaSignature="MEQCICh10SofkNHa5iJgVWDi2O8RBYyN+nxkFEL7u/tBuWboAiB6VOV/WQMRJE+kRoICZXAhq5b24WkgqcDs0z7gyBkGVw=="
                        sparkle:version="1.5.5880"
                        length="0"
                        type="application/octet-stream" />
@@ -26,7 +27,9 @@ The following snippet shows a sample RSS 2.0 feed with an `item` element represe
 
 Note that, in this example, the `enclosure` element's `length` is 0. While WinSparkle works without the `length` attribute, the RSS Best Practice Profile recommends setting `length` to 0 in case a publisher can't determine the enclosure's size.
 
-See [Sparkle documentation](https://github.com/sparkle-project/Sparkle/wiki/Publishing-An-Update) for detailed information about the feed format.  Currently not all options are supported by WinSparkle such as DSA signatures. See below for additional supported extensions.
+See [Sparkle documentation](https://sparkle-project.org/documentation/publishing/) for detailed information about the feed format.  Currently not all options are supported by WinSparkle. See below for additional supported extensions.
+
+DSA signatures are now supported. Refer to [official documentation](https://github.com/vslavik/winsparkle#dsa-signatures) for details.
 
 ## Publishing the Appcast
 
@@ -56,4 +59,4 @@ Useful values for common installers are listed below:
 |-----------|--------------------------------|----------------------------------------------------------|
 | InnoSetup | `/SILENT /SP-`                 | Shows only progress and errors, no startup prompt. [(docs)](http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline) |
 | MSI       | `/passive`                     | Unattended mode, shows progress bar only.                |
-| 
+| NSIS      | `/S`                           | [Silent mode](http://nsis.sourceforge.net/Docs/Chapter4.html#silent). No standard prompts or pages are shown. |
