@@ -57,6 +57,6 @@ Useful values for common installers are listed below:
 
 | Installer | `sparkle:installerArguments`   | Notes                                                    |
 |-----------|--------------------------------|----------------------------------------------------------|
-| InnoSetup | `/SILENT /SP-`                 | Shows only progress and errors, no startup prompt. [(docs)](http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline) |
+| InnoSetup | `/SILENT /SP- /NOICONS`        | Shows only progress and errors, no startup prompt ([docs](http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline), [docs](http://www.jrsoftware.org/ishelp/topic_technotes.htm)). |
 | MSI       | `/passive`                     | Unattended mode, shows progress bar only.                |
 | NSIS      | `/S`                           | [Silent mode](http://nsis.sourceforge.net/Docs/Chapter4.html#silent). No standard prompts or pages are shown. |
