@@ -37,7 +37,7 @@ Appcasts are accessed over HTTPS or HTTP, so it's enough to upload its XML file 
 
 ## Security Considerations
 
-It is essential that all parts of the update are server over secure connections. *Always use HTTPS and never unencrypted plain HTTP!* This means not only the appcast feed itself, but also resources linked from it, namely the release notes (if not embedded) and the downloads itself. Not doing so would expose your users to [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks in various forms (e.g. hiding an update from them or misrepresenting its contents).
+It is essential that all parts of the update are served over secure connections. *Always use HTTPS and never unencrypted plain HTTP!* This means not only the appcast feed itself, but also resources linked from it, namely the release notes (if not embedded) and the downloads itself. Not doing so would expose your users to [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks in various forms (e.g. hiding an update from them or misrepresenting its contents).
 
 ## WinSparkle Extensions
 
