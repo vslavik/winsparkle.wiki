@@ -43,11 +43,12 @@ It is essential that all parts of the update are served over secure connections.
 
 ### Platform-specific Updates
 
-Sparkle feeds format allows specifying update's platform with the `sparkle:os` attribute, which makes it possible to have e.g. files for both OS X and Windows in a single appcast. This was more of a theoretical possibility, but WinSparkle adopts and respects `sparkle:os`. The attribute can have one of the following values:
+Sparkle feeds format allows specifying update's platform with the `sparkle:os` attribute, which makes it possible to have e.g. files for both MacOS and Windows in a single appcast. WinSparkle adopts and respects `sparkle:os`. The attribute can have one of the following values:
 
  * `windows` for any Windows downloads
  * `windows-x86` for 32-bit Windows
  * `windows-x64` for 64-bit Windows. Notice that this will only be used by 64-bit WinSparkle.dll, it does *not* check the OS bitness. In other words, 32-bit WinSparkle.dll will not use this item even if running on 64-bit Windows in WoW64 mode.
+ * `macos` for any MacOS downloads (requires Sparkle >= 1.18.1)
 
 ### Installer Arguments
 
