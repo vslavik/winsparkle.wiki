@@ -48,6 +48,7 @@ Sparkle feeds format allows specifying update's platform with the `sparkle:os` a
  * `windows` for any Windows downloads
  * `windows-x86` for 32-bit Windows
  * `windows-x64` for 64-bit Windows. Notice that this will only be used by 64-bit WinSparkle.dll, it does *not* check the OS bitness. In other words, 32-bit WinSparkle.dll will not use this item even if running on 64-bit Windows in WoW64 mode.
+ * `windows-arm64` for ARM64 Windows. (Same comment as for `windows-64` applies.)
  * `macos` for any MacOS downloads (requires Sparkle >= 1.18.1)
 
 ### Installer Arguments
