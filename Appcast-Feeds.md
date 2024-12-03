@@ -1,4 +1,4 @@
-WinSparkle shares its updates checking mechanism with [OS X Sparkle](https://sparkle-project.org/). It reads information about available versions from an appcast — a RSS 2.0 feed with some extensions.
+WinSparkle shares its updates checking mechanism with MacOS [Sparkle](https://sparkle-project.org/). It reads information about available versions from an appcast — a RSS 2.0 feed with some extensions.
 
 The following snippet shows a sample RSS 2.0 feed with an `item` element representing the appcast:
 
@@ -11,13 +11,13 @@ The following snippet shows a sample RSS 2.0 feed with an `item` element represe
         <language>en</language>
         <item>
             <title>Version 1.5.5880</title>
+            <sparkle:version>1.5.5880</sparkle:version>
             <sparkle:releaseNotesLink>
                 https://your_domain/your_path/release_notes.html
             </sparkle:releaseNotesLink>
             <pubDate>Fri, 06 Feb 2016 22:49:00 +0100</pubDate>
             <enclosure url="https://your_domain/your_path/setup.exe"
                        sparkle:dsaSignature="MEQCICh10SofkNHa5iJgVWDi2O8RBYyN+nxkFEL7u/tBuWboAiB6VOV/WQMRJE+kRoICZXAhq5b24WkgqcDs0z7gyBkGVw=="
-                       sparkle:version="1.5.5880"
                        length="0"
                        type="application/octet-stream" />
         </item>
@@ -39,7 +39,13 @@ Appcasts are accessed over HTTPS or HTTP, so it's enough to upload its XML file 
 
 It is essential that all parts of the update are served over secure connections. *Always use HTTPS and never unencrypted plain HTTP!* This means not only the appcast feed itself, but also resources linked from it, namely the release notes (if not embedded) and the downloads itself. Not doing so would expose your users to [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks in various forms (e.g. hiding an update from them or misrepresenting its contents).
 
-## WinSparkle Extensions
+## WinSparkle Specifics and Extensions
+
+### Specifying minimum OS version
+
+Minimum required Windows version can be set by providing `<sparkle:minimumSystemVersion>`, same as on Mac. The value is interpreted as a tuple of 1-3 numbers *major[.minor[.build]]* (preferred) or *major[.minor[.servicepack]]* (deprecated). Components except *major* are optional and default to 0. Standard Windows versioning is used, e.g. "10.0" for Windows 10, "6.2" for Windows 8 etc; see [this helpful list by Inno Setup](https://jrsoftware.org/ishelp/index.php?topic=setup_minversion).
+
+Note that support for build numbers was added in WinSparkle 0.8.2. If you have active installs using older versions, you must limit yourself to only *major.minor* or *major.minor.servicepack*.
 
 ### Platform-specific Updates
 
