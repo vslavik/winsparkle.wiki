@@ -43,9 +43,9 @@ It is essential that all parts of the update are served over secure connections.
 
 ### Specifying minimum OS version
 
-Minimum required Windows version can be set by providing `<sparkle:minimumSystemVersion>`, same as on Mac. The value is interpreted as a tuple of 1-3 numbers *major[.minor[.build]]* (preferred) or *major[.minor[.servicepack]]* (deprecated). Components except *major* are optional and default to 0. Standard Windows versioning is used, e.g. "10.0" for Windows 10, "6.2" for Windows 8 etc; see [this helpful list by Inno Setup](https://jrsoftware.org/ishelp/index.php?topic=setup_minversion).
+Minimum required Windows version can be set by providing `<sparkle:minimumSystemVersion>`, same as on Mac. The value is interpreted as a tuple of 1-3 numbers *major[.minor[.build]]*. Components except *major* are optional and default to 0. Standard Windows versioning is used, e.g. "10.0" for Windows 10, "6.2" for Windows 8, "10.0.22000" for Windows 11 etc; see [this helpful list by Inno Setup](https://jrsoftware.org/ishelp/index.php?topic=setup_minversion).
 
-Note that support for build numbers was added in WinSparkle 0.8.2. If you have active installs using older versions, you must limit yourself to only *major.minor* or *major.minor.servicepack*.
+*Backwards compatibility note:* Support for build numbers was added in WinSparkle 0.8.3. Previous versions interpreted the 3rd component as service pack number. This is still supported, but not recommended. If you have active installs using WinSparkle 0.8.1 or older, you must either limit yourself to only *major.minor* or *major.minor.servicepack* syntaxes, or you can use the alternative syntax of *major.minor-build*, which will be recognized by newer versions of WinSparkle, while older versions will only parse the *major.minor* part.
 
 ### Platform-specific Updates
 
