@@ -9,4 +9,5 @@ Welcome to the WinSparkle wiki!
 
 ### Advanced Stuff
 
+1. [[Upgrading from DSA to EdDSA signatures]]
 1. [[Registry Settings]]
