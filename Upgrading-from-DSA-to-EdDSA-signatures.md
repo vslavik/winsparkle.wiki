@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> As of now, WinSparkle 0.9.0 needed for this migration was not yet released.
-
 This document describes how to migrate apps that used older, now deprecated DSA signatures, to EdDSA without disruptions.
 
 ### Add EdDSA signatures
