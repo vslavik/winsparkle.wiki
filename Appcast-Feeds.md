@@ -1,1 +1,1 @@
-→ Moved to [WinSparkle's Publish Updates guide](https://winsparkle.org/guides/publishing-updates/)
+→ Moved to [WinSparkle's Publishing Updates guide](https://winsparkle.org/guides/publishing-updates/)
