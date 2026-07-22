@@ -1,3 +1,3 @@
 ## C/C++
 
-See the Doxygen-generated documentation in [include/winsparkle.h](https://github.com/vslavik/winsparkle/blob/master/include/winsparkle.h).
+ →  Moved to [WinSparkle C API docs](https://winsparkle.org/c-api/setup-lifecycle/)
