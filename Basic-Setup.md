@@ -1,1 +1,1 @@
-→ Moved to [Integrating WinSparkle](https://winsparkle.org/guides/integrating-winsparkle/) guide.
+→ Moved to [Integrating WinSparkle](https://winsparkle.org/guides/integrating-winsparkle/) guide
