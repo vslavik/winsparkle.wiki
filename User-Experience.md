@@ -1,1 +1,1 @@
-→ Moved to https://winsparkle.org/appendix/user-experience/
+→ Moved to [WinSparkle user experience](https://winsparkle.org/appendix/user-experience/) article
